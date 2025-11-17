@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: entity.AuctioneerTest
+-------------------------------------------------------------------------------
+Tests run: 3, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 1.640 s -- in entity.AuctioneerTest

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<persistence version="3.0" xmlns="https://jakarta.ee/xml/ns/persistence" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="https://jakarta.ee/xml/ns/persistence                                  https://jakarta.ee/xml/ns/persistence/persistence_3_0.xsd">
+  <persistence-unit name="leilao360PU" transaction-type="RESOURCE_LOCAL">
+    <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
+    <class>entity.User</class>
+    <class>entity.Property</class>
+    <class>entity.Auction</class>
+    <class>entity.Bid</class>
+    <class>entity.Payment</class>
+    <class>entity.Client</class>
+    <class>entity.Auctioneer</class>
+    <properties>
+      <!-- Configuração do Derby em modo memória -->
+      <property name="jakarta.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:derby:memory:exemplo_01;create=true"/>
+      <property name="jakarta.persistence.jdbc.user" value="app"/>
+      <property name="jakarta.persistence.jdbc.password" value="app"/>
+      <!-- EclipseLink: recria o schema automaticamente -->
+      <property name="jakarta.persistence.schema-generation.database.action" value="drop-and-create"/>
+      <property name="eclipselink.logging.level" value="FINE"/>
+    </properties>
+  </persistence-unit>
+</persistence>

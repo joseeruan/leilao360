@@ -1,0 +1,10 @@
+entity\User.class
+entity\Client.class
+entity\PaymentStatus.class
+entity\Auctioneer.class
+entity\AuctionStatus.class
+entity\Payment.class
+entity\Property.class
+japl\Leilao360.class
+entity\Auction.class
+entity\Bid.class

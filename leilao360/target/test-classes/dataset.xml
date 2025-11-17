@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+
+    <!-- ===========================
+         USERS (HERANÇA)
+    ============================ -->
+    <USERS 
+        ID="1" 
+        EMAIL="joao@teste.com" 
+        PASSWORD="senha123"
+        DTYPE="Client"
+    />
+    
+    <USERS 
+        ID="2" 
+        EMAIL="maria@teste.com" 
+        PASSWORD="senha456"
+        DTYPE="Client"
+    />
+
+    <!-- ===========================
+         PROPERTIES
+    ============================ -->
+    <PROPERTIES 
+        ID="1"
+        TITLE="Casa na Praia"
+        DESCRIPTION="Casa ampla com vista para o mar"
+        CLIENT_ESTIMATED_VALUE="150000.00"
+        OWNER_ID="1"
+    />
+
+    <PROPERTIES 
+        ID="2"
+        TITLE="Apartamento no Centro"
+        DESCRIPTION="Apto 2 quartos, ótima localização"
+        CLIENT_ESTIMATED_VALUE="220000.00"
+        OWNER_ID="1"
+    />
+
+    <!-- ===========================
+         AUCTIONS
+    ============================ -->
+    <AUCTIONS
+        ID="1"
+        START_DATE="2025-11-01 09:00:00"
+        END_DATE="2025-11-08 18:00:00"
+        INITIAL_PRICE="50000.00"
+        STATUS="OPEN"
+        PROPERTY_ID="1"
+    />
+
+    <!-- ===========================
+         MANY-TO-MANY AUCTION_USERS
+    ============================ -->
+    <AUCTION_USERS 
+        AUCTION_ID="1" 
+        USER_ID="1"
+    />
+
+    <AUCTION_USERS 
+        AUCTION_ID="1" 
+        USER_ID="2"
+    />
+
+    <!-- ===========================
+         BIDS
+    ============================ -->
+    <BIDS
+        ID="1"
+        AMOUNT="60000.00"
+        PLACED_AT="2025-11-01 10:15:00"
+        BIDDER_ID="2"
+        AUCTION_ID="1"
+    />
+
+    <BIDS
+        ID="2"
+        AMOUNT="65000.00"
+        PLACED_AT="2025-11-02 14:30:00"
+        BIDDER_ID="2"
+        AUCTION_ID="1"
+    />
+
+    <!-- ===========================
+         PAYMENTS
+    ============================ -->
+    <PAYMENTS 
+        ID="1"
+        AMOUNT="65000.00"
+        PAYMENT_DATE="2025-11-09 12:00:00"
+        STATUS="PENDING"
+        WINNER_ID="2"
+        AUCTION_ID="1"
+    />
+
+</dataset>

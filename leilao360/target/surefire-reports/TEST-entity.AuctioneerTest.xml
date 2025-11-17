@@ -1,0 +1,521 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="entity.AuctioneerTest" time="1.64" tests="3" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="23"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="C:\Users\joser\Downloads\leilao360\leilao360\target\test-classes;C:\Users\joser\Downloads\leilao360\leilao360\target\classes;C:\Users\joser\.m2\repository\org\eclipse\persistence\eclipselink\4.0.4\eclipselink-4.0.4.jar;C:\Users\joser\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\joser\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\joser\.m2\repository\com\sun\xml\bind\jaxb-xjc\4.0.5\jaxb-xjc-4.0.5.jar;C:\Users\joser\.m2\repository\com\sun\xml\bind\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\joser\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\joser\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa\4.0.4\org.eclipse.persistence.jpa-4.0.4.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.asm\9.7.0\org.eclipse.persistence.asm-9.7.0.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.core\4.0.4\org.eclipse.persistence.core-4.0.4.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa.jpql\4.0.4\org.eclipse.persistence.jpa.jpql-4.0.4.jar;C:\Users\joser\.m2\repository\org\apache\derby\derbyclient\10.16.1.1\derbyclient-10.16.1.1.jar;C:\Users\joser\.m2\repository\org\apache\derby\derbyshared\10.16.1.1\derbyshared-10.16.1.1.jar;C:\Users\joser\.m2\repository\org\apache\derby\derby\10.16.1.1\derby-10.16.1.1.jar;C:\Users\joser\.m2\repository\org\apache\derby\derbytools\10.16.1.1\derbytools-10.16.1.1.jar;C:\Users\joser\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\joser\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\joser\.m2\repository\org\dbunit\dbunit\2.7.3\dbunit-2.7.3.jar;C:\Users\joser\.m2\repository\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar;C:\Users\joser\.m2\repository\org\postgresql\postgresql\42.3.1\postgresql-42.3.1.jar;C:\Users\joser\.m2\repository\org\checkerframework\checker-qual\3.5.0\checker-qual-3.5.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\jdbc\ojdbc8\19.3.0.0\ojdbc8-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\jdbc\ucp\19.3.0.0\ucp-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\security\oraclepki\19.3.0.0\oraclepki-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\security\osdt_cert\19.3.0.0\osdt_cert-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\security\osdt_core\19.3.0.0\osdt_core-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\ha\simplefan\19.3.0.0\simplefan-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\ha\ons\19.3.0.0\ons-19.3.0.0.jar;C:\Users\joser\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="America/Fortaleza"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="23"/>
+    <property name="user.country" value="BR"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-23\bin"/>
+    <property name="sun.java.command" value="C:\Users\joser\AppData\Local\Temp\surefire2436644173072398939\surefirebooter-20251116145543203_3.jar C:\Users\joser\AppData\Local\Temp\surefire2436644173072398939 2025-11-16T14-55-43_090-jvmRun1 surefire-20251116145543203_1tmp surefire_0-20251116145543203_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="C:\Users\joser\Downloads\leilao360\leilao360\target\test-classes;C:\Users\joser\Downloads\leilao360\leilao360\target\classes;C:\Users\joser\.m2\repository\org\eclipse\persistence\eclipselink\4.0.4\eclipselink-4.0.4.jar;C:\Users\joser\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\joser\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\joser\.m2\repository\com\sun\xml\bind\jaxb-xjc\4.0.5\jaxb-xjc-4.0.5.jar;C:\Users\joser\.m2\repository\com\sun\xml\bind\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\joser\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\joser\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa\4.0.4\org.eclipse.persistence.jpa-4.0.4.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.asm\9.7.0\org.eclipse.persistence.asm-9.7.0.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.core\4.0.4\org.eclipse.persistence.core-4.0.4.jar;C:\Users\joser\.m2\repository\org\eclipse\persistence\org.eclipse.persistence.jpa.jpql\4.0.4\org.eclipse.persistence.jpa.jpql-4.0.4.jar;C:\Users\joser\.m2\repository\org\apache\derby\derbyclient\10.16.1.1\derbyclient-10.16.1.1.jar;C:\Users\joser\.m2\repository\org\apache\derby\derbyshared\10.16.1.1\derbyshared-10.16.1.1.jar;C:\Users\joser\.m2\repository\org\apache\derby\derby\10.16.1.1\derby-10.16.1.1.jar;C:\Users\joser\.m2\repository\org\apache\derby\derbytools\10.16.1.1\derbytools-10.16.1.1.jar;C:\Users\joser\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\joser\.m2\repository\org\hamcrest\hamcrest-core\1.3\hamcrest-core-1.3.jar;C:\Users\joser\.m2\repository\org\dbunit\dbunit\2.7.3\dbunit-2.7.3.jar;C:\Users\joser\.m2\repository\org\slf4j\slf4j-api\1.7.25\slf4j-api-1.7.25.jar;C:\Users\joser\.m2\repository\org\postgresql\postgresql\42.3.1\postgresql-42.3.1.jar;C:\Users\joser\.m2\repository\org\checkerframework\checker-qual\3.5.0\checker-qual-3.5.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\jdbc\ojdbc8\19.3.0.0\ojdbc8-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\jdbc\ucp\19.3.0.0\ucp-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\security\oraclepki\19.3.0.0\oraclepki-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\security\osdt_cert\19.3.0.0\osdt_cert-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\security\osdt_core\19.3.0.0\osdt_core-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\ha\simplefan\19.3.0.0\simplefan-19.3.0.0.jar;C:\Users\joser\.m2\repository\com\oracle\database\ha\ons\19.3.0.0\ons-19.3.0.0.jar;C:\Users\joser\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\joser"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-10-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-23"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\joser\Downloads\leilao360\leilao360"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\joser\AppData\Local\Temp\surefire2436644173072398939\surefirebooter-20251116145543203_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="23.0.1+11-39"/>
+    <property name="user.name" value="joser"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="maven.ext.class.path" value="D:\Netbeans\NetBeans-25\netbeans\java\maven-nblib\netbeans-eventspy.jar"/>
+    <property name="localRepository" value="C:\Users\joser\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\joser\AppData\Local\Temp\"/>
+    <property name="java.version" value="23.0.1"/>
+    <property name="user.dir" value="C:\Users\joser\Downloads\leilao360\leilao360"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-23\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Python313\Scripts\;C:\Python313\;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Oracle\Java\java8path;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\MinGW\bin;C:\Users\joser\.jdks\openjdk-21.0.2\bin;C:\Users\joser\Downloads\devtools\apache-maven-3.9.9\bin;C:\Program Files\mosquitto;C:\Users\joser\OneDrive\Área de Trabalho\gradle-8.12.1\bin;C:\Program Files\nodejs\;C:\ProgramData\chocolatey\bin;C:\Program Files\Git\cmd;C:\Users\joser\AppData\Local\Microsoft\WindowsApps;C:\Users\joser\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\joser\AppData\Local\GitHubDesktop\bin;C:\MinGW\bin;E:\Pycharm\PyCharm 2024.2.1\bin;;E:\Pycharm\PyCharm Community Edition 2024.2.1\bin;;C:\Program Files\JetBrains\CLion 2024.2.3\bin;;C:\Users\joser\OneDrive\Área de Trabalho\gradle-8.12.1;C:\Users\joser\AppData\Roaming\npm;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="23.0.1+11-39"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="67.0"/>
+  </properties>
+  <testcase name="testFindAuctioneerById" classname="entity.AuctioneerTest" time="1.575">
+    <system-out><![CDATA[[EL Fine]: server: 2025-11-16 14:55:44.032--Thread(Thread[#1,main,5,main])--Configured server platform: org.eclipse.persistence.platform.server.NoServerPlatform
+[EL Config]: metadata: 2025-11-16 14:55:44.147--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The access type for the persistent class [class entity.User] is set to [FIELD].
+[EL Config]: metadata: 2025-11-16 14:55:44.166--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the many to many mapping element [field auctions] is being defaulted to: class entity.Auction.
+[EL Config]: metadata: 2025-11-16 14:55:44.167--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the one to many mapping element [field properties] is being defaulted to: class entity.Property.
+[EL Config]: metadata: 2025-11-16 14:55:44.168--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The access type for the persistent class [class entity.Property] is set to [FIELD].
+[EL Config]: metadata: 2025-11-16 14:55:44.17--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the many to one mapping element [field owner] is being defaulted to: class entity.User.
+[EL Config]: metadata: 2025-11-16 14:55:44.171--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The access type for the persistent class [class entity.Client] is set to [FIELD].
+[EL Config]: metadata: 2025-11-16 14:55:44.171--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The access type for the persistent class [class entity.Bid] is set to [FIELD].
+[EL Config]: metadata: 2025-11-16 14:55:44.171--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the many to one mapping element [field bidder] is being defaulted to: class entity.User.
+[EL Config]: metadata: 2025-11-16 14:55:44.173--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the many to one mapping element [field auction] is being defaulted to: class entity.Auction.
+[EL Config]: metadata: 2025-11-16 14:55:44.173--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The access type for the persistent class [class entity.Auction] is set to [FIELD].
+[EL Config]: metadata: 2025-11-16 14:55:44.173--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the one to one mapping element [field property] is being defaulted to: class entity.Property.
+[EL Config]: metadata: 2025-11-16 14:55:44.174--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the one to many mapping element [field bids] is being defaulted to: class entity.Bid.
+[EL Config]: metadata: 2025-11-16 14:55:44.177--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the many to many mapping element [field participants] is being defaulted to: class entity.User.
+[EL Config]: metadata: 2025-11-16 14:55:44.177--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The access type for the persistent class [class entity.Auctioneer] is set to [FIELD].
+[EL Config]: metadata: 2025-11-16 14:55:44.177--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The access type for the persistent class [class entity.Payment] is set to [FIELD].
+[EL Config]: metadata: 2025-11-16 14:55:44.177--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the many to one mapping element [field winner] is being defaulted to: class entity.User.
+[EL Config]: metadata: 2025-11-16 14:55:44.178--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target entity (reference) class for the one to one mapping element [field auction] is being defaulted to: class entity.Auction.
+[EL Config]: metadata: 2025-11-16 14:55:44.178--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The alias name for the entity class [class entity.User] is being defaulted to: User.
+[EL Config]: metadata: 2025-11-16 14:55:44.18--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The discriminator column name for the root inheritance class [entity.User] is being defaulted to: DTYPE.
+[EL Config]: metadata: 2025-11-16 14:55:44.19--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [profilePicture] is being defaulted to: PROFILEPICTURE.
+[EL Config]: metadata: 2025-11-16 14:55:44.191--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [password] is being defaulted to: PASSWORD.
+[EL Config]: metadata: 2025-11-16 14:55:44.192--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [id] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.192--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [email] is being defaulted to: EMAIL.
+[EL Config]: metadata: 2025-11-16 14:55:44.192--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The alias name for the entity class [class entity.Property] is being defaulted to: Property.
+[EL Config]: metadata: 2025-11-16 14:55:44.193--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [description] is being defaulted to: DESCRIPTION.
+[EL Config]: metadata: 2025-11-16 14:55:44.193--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [id] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.193--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [title] is being defaulted to: TITLE.
+[EL Config]: metadata: 2025-11-16 14:55:44.193--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The alias name for the entity class [class entity.Client] is being defaulted to: Client.
+[EL Config]: metadata: 2025-11-16 14:55:44.194--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the inheritance class [class entity.Client] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.194--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The foreign key column name for the inheritance class [entity.Client] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.194--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [cpf] is being defaulted to: CPF.
+[EL Config]: metadata: 2025-11-16 14:55:44.194--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The alias name for the entity class [class entity.Bid] is being defaulted to: Bid.
+[EL Config]: metadata: 2025-11-16 14:55:44.196--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [id] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.196--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The alias name for the entity class [class entity.Auction] is being defaulted to: Auction.
+[EL Config]: metadata: 2025-11-16 14:55:44.197--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [id] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.199--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The alias name for the entity class [class entity.Auctioneer] is being defaulted to: Auctioneer.
+[EL Config]: metadata: 2025-11-16 14:55:44.199--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the inheritance class [class entity.Auctioneer] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.199--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The foreign key column name for the inheritance class [entity.Auctioneer] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.199--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [creci] is being defaulted to: CRECI.
+[EL Config]: metadata: 2025-11-16 14:55:44.2--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The alias name for the entity class [class entity.Payment] is being defaulted to: Payment.
+[EL Config]: metadata: 2025-11-16 14:55:44.2--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The column name for element [id] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.207--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the mapping element [field owner] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.207--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the mapping element [field bidder] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.207--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the mapping element [field auction] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.208--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the mapping element [field property] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.217--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The source primary key column name for the many to many mapping [field participants] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.217--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The target primary key column name for the many to many mapping [field participants] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.217--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the mapping element [field winner] is being defaulted to: ID.
+[EL Config]: metadata: 2025-11-16 14:55:44.218--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--The primary key column name for the mapping element [field auction] is being defaulted to: ID.
+[EL Info]: 2025-11-16 14:55:44.309--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--EclipseLink, version: Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7
+[EL Fine]: connection: 2025-11-16 14:55:44.913--Thread(Thread[#1,main,5,main])--Detected database platform: org.eclipse.persistence.platform.database.JavaDBPlatform
+[EL Fine]: connection: 2025-11-16 14:55:44.926--ServerSession(657381435)--Connection(1986581856)--Thread(Thread[#1,main,5,main])--connecting(DatabaseLogin(
+	platform=>JavaDBPlatform
+	user name=> "app"
+	datasource URL=> "jdbc:derby:memory:exemplo_01;create=true"
+))
+[EL Config]: connection: 2025-11-16 14:55:44.94--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--Connected: jdbc:derby:memory:exemplo_01
+	User: app
+	Database: Apache Derby  Version: 10.16.1.1 - (1901046)
+	Driver: Apache Derby Embedded JDBC Driver  Version: 10.16.1.1 - (1901046)
+[EL Fine]: connection: 2025-11-16 14:55:44.973--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--/file:/C:/Users/joser/Downloads/leilao360/leilao360/target/classes/_leilao360PU login successful
+[EL Fine]: sql: 2025-11-16 14:55:44.988--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE PROPERTIES DROP CONSTRAINT PROPERTIESOWNER_ID
+[EL Fine]: sql: 2025-11-16 14:55:45.058--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.088--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'PROPERTIES' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE PROPERTIES DROP CONSTRAINT PROPERTIESOWNER_ID
+Query: DataModifyQuery(sql="ALTER TABLE PROPERTIES DROP CONSTRAINT PROPERTIESOWNER_ID")
+[EL Fine]: sql: 2025-11-16 14:55:45.093--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTIONS DROP CONSTRAINT AUCTIONSPROPERTYID
+[EL Fine]: sql: 2025-11-16 14:55:45.094--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.094--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'AUCTIONS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE AUCTIONS DROP CONSTRAINT AUCTIONSPROPERTYID
+Query: DataModifyQuery(sql="ALTER TABLE AUCTIONS DROP CONSTRAINT AUCTIONSPROPERTYID")
+[EL Fine]: sql: 2025-11-16 14:55:45.094--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE bids DROP CONSTRAINT FK_bids_auction_id
+[EL Fine]: sql: 2025-11-16 14:55:45.096--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.096--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'BIDS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE bids DROP CONSTRAINT FK_bids_auction_id
+Query: DataModifyQuery(sql="ALTER TABLE bids DROP CONSTRAINT FK_bids_auction_id")
+[EL Fine]: sql: 2025-11-16 14:55:45.097--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE bids DROP CONSTRAINT FK_bids_bidder_id
+[EL Fine]: sql: 2025-11-16 14:55:45.097--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.098--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'BIDS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE bids DROP CONSTRAINT FK_bids_bidder_id
+Query: DataModifyQuery(sql="ALTER TABLE bids DROP CONSTRAINT FK_bids_bidder_id")
+[EL Fine]: sql: 2025-11-16 14:55:45.098--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE payments DROP CONSTRAINT payments_winner_id
+[EL Fine]: sql: 2025-11-16 14:55:45.098--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.099--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'PAYMENTS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE payments DROP CONSTRAINT payments_winner_id
+Query: DataModifyQuery(sql="ALTER TABLE payments DROP CONSTRAINT payments_winner_id")
+[EL Fine]: sql: 2025-11-16 14:55:45.099--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE payments DROP CONSTRAINT paymentsauction_id
+[EL Fine]: sql: 2025-11-16 14:55:45.099--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.1--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'PAYMENTS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE payments DROP CONSTRAINT paymentsauction_id
+Query: DataModifyQuery(sql="ALTER TABLE payments DROP CONSTRAINT paymentsauction_id")
+[EL Fine]: sql: 2025-11-16 14:55:45.1--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE CLIENTS DROP CONSTRAINT FK_CLIENTS_ID
+[EL Fine]: sql: 2025-11-16 14:55:45.101--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.101--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'CLIENTS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE CLIENTS DROP CONSTRAINT FK_CLIENTS_ID
+Query: DataModifyQuery(sql="ALTER TABLE CLIENTS DROP CONSTRAINT FK_CLIENTS_ID")
+[EL Fine]: sql: 2025-11-16 14:55:45.101--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTIONEERS DROP CONSTRAINT FK_AUCTIONEERS_ID
+[EL Fine]: sql: 2025-11-16 14:55:45.102--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.102--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'AUCTIONEERS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE AUCTIONEERS DROP CONSTRAINT FK_AUCTIONEERS_ID
+Query: DataModifyQuery(sql="ALTER TABLE AUCTIONEERS DROP CONSTRAINT FK_AUCTIONEERS_ID")
+[EL Fine]: sql: 2025-11-16 14:55:45.102--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTION_USERS DROP CONSTRAINT AUCTIONUSERSUSERID
+[EL Fine]: sql: 2025-11-16 14:55:45.103--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.103--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'AUCTION_USERS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE AUCTION_USERS DROP CONSTRAINT AUCTIONUSERSUSERID
+Query: DataModifyQuery(sql="ALTER TABLE AUCTION_USERS DROP CONSTRAINT AUCTIONUSERSUSERID")
+[EL Fine]: sql: 2025-11-16 14:55:45.103--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTION_USERS DROP CONSTRAINT CTIONUSERSUCTIONID
+[EL Fine]: sql: 2025-11-16 14:55:45.104--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.104--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'ALTER TABLE' cannot be performed on 'AUCTION_USERS' because it does not exist.
+Error Code: 30000
+Call: ALTER TABLE AUCTION_USERS DROP CONSTRAINT CTIONUSERSUCTIONID
+Query: DataModifyQuery(sql="ALTER TABLE AUCTION_USERS DROP CONSTRAINT CTIONUSERSUCTIONID")
+[EL Fine]: sql: 2025-11-16 14:55:45.106--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.107--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.107--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE USERS
+Query: DataModifyQuery(sql="DROP TABLE USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.108--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE PROPERTIES
+[EL Fine]: sql: 2025-11-16 14:55:45.108--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.108--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PROPERTIES' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE PROPERTIES
+Query: DataModifyQuery(sql="DROP TABLE PROPERTIES")
+[EL Fine]: sql: 2025-11-16 14:55:45.108--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONS
+[EL Fine]: sql: 2025-11-16 14:55:45.109--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.109--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONS")
+[EL Fine]: sql: 2025-11-16 14:55:45.11--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE bids
+[EL Fine]: sql: 2025-11-16 14:55:45.11--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.111--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'BIDS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE bids
+Query: DataModifyQuery(sql="DROP TABLE bids")
+[EL Fine]: sql: 2025-11-16 14:55:45.111--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE payments
+[EL Fine]: sql: 2025-11-16 14:55:45.112--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.112--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PAYMENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE payments
+Query: DataModifyQuery(sql="DROP TABLE payments")
+[EL Fine]: sql: 2025-11-16 14:55:45.112--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE CLIENTS
+[EL Fine]: sql: 2025-11-16 14:55:45.113--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.114--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'CLIENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE CLIENTS
+Query: DataModifyQuery(sql="DROP TABLE CLIENTS")
+[EL Fine]: sql: 2025-11-16 14:55:45.114--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONEERS
+[EL Fine]: sql: 2025-11-16 14:55:45.115--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.115--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONEERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONEERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONEERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.115--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTION_USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.116--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.116--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTION_USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTION_USERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTION_USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.117--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.117--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.118--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE USERS
+Query: DataModifyQuery(sql="DROP TABLE USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.118--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE PROPERTIES
+[EL Fine]: sql: 2025-11-16 14:55:45.119--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.12--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PROPERTIES' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE PROPERTIES
+Query: DataModifyQuery(sql="DROP TABLE PROPERTIES")
+[EL Fine]: sql: 2025-11-16 14:55:45.12--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONS
+[EL Fine]: sql: 2025-11-16 14:55:45.121--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.121--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONS")
+[EL Fine]: sql: 2025-11-16 14:55:45.121--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE bids
+[EL Fine]: sql: 2025-11-16 14:55:45.122--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.122--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'BIDS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE bids
+Query: DataModifyQuery(sql="DROP TABLE bids")
+[EL Fine]: sql: 2025-11-16 14:55:45.122--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE payments
+[EL Fine]: sql: 2025-11-16 14:55:45.123--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.123--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PAYMENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE payments
+Query: DataModifyQuery(sql="DROP TABLE payments")
+[EL Fine]: sql: 2025-11-16 14:55:45.123--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE CLIENTS
+[EL Fine]: sql: 2025-11-16 14:55:45.124--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.124--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'CLIENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE CLIENTS
+Query: DataModifyQuery(sql="DROP TABLE CLIENTS")
+[EL Fine]: sql: 2025-11-16 14:55:45.124--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONEERS
+[EL Fine]: sql: 2025-11-16 14:55:45.125--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.125--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONEERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONEERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONEERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.125--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTION_USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.126--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.126--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTION_USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTION_USERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTION_USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.126--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.127--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.127--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE USERS
+Query: DataModifyQuery(sql="DROP TABLE USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.127--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE PROPERTIES
+[EL Fine]: sql: 2025-11-16 14:55:45.128--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.128--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PROPERTIES' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE PROPERTIES
+Query: DataModifyQuery(sql="DROP TABLE PROPERTIES")
+[EL Fine]: sql: 2025-11-16 14:55:45.128--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONS
+[EL Fine]: sql: 2025-11-16 14:55:45.129--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.13--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONS")
+[EL Fine]: sql: 2025-11-16 14:55:45.13--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE bids
+[EL Fine]: sql: 2025-11-16 14:55:45.13--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.131--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'BIDS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE bids
+Query: DataModifyQuery(sql="DROP TABLE bids")
+[EL Fine]: sql: 2025-11-16 14:55:45.131--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE payments
+[EL Fine]: sql: 2025-11-16 14:55:45.132--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.132--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PAYMENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE payments
+Query: DataModifyQuery(sql="DROP TABLE payments")
+[EL Fine]: sql: 2025-11-16 14:55:45.132--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE CLIENTS
+[EL Fine]: sql: 2025-11-16 14:55:45.133--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.133--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'CLIENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE CLIENTS
+Query: DataModifyQuery(sql="DROP TABLE CLIENTS")
+[EL Fine]: sql: 2025-11-16 14:55:45.133--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONEERS
+[EL Fine]: sql: 2025-11-16 14:55:45.134--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.134--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONEERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONEERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONEERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.134--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTION_USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.135--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.135--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTION_USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTION_USERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTION_USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.135--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.136--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.136--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE USERS
+Query: DataModifyQuery(sql="DROP TABLE USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.136--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE PROPERTIES
+[EL Fine]: sql: 2025-11-16 14:55:45.137--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.137--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PROPERTIES' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE PROPERTIES
+Query: DataModifyQuery(sql="DROP TABLE PROPERTIES")
+[EL Fine]: sql: 2025-11-16 14:55:45.137--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONS
+[EL Fine]: sql: 2025-11-16 14:55:45.138--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.138--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONS")
+[EL Fine]: sql: 2025-11-16 14:55:45.139--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE bids
+[EL Fine]: sql: 2025-11-16 14:55:45.14--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.14--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'BIDS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE bids
+Query: DataModifyQuery(sql="DROP TABLE bids")
+[EL Fine]: sql: 2025-11-16 14:55:45.14--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE payments
+[EL Fine]: sql: 2025-11-16 14:55:45.141--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.141--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PAYMENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE payments
+Query: DataModifyQuery(sql="DROP TABLE payments")
+[EL Fine]: sql: 2025-11-16 14:55:45.141--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE CLIENTS
+[EL Fine]: sql: 2025-11-16 14:55:45.142--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.142--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'CLIENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE CLIENTS
+Query: DataModifyQuery(sql="DROP TABLE CLIENTS")
+[EL Fine]: sql: 2025-11-16 14:55:45.142--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONEERS
+[EL Fine]: sql: 2025-11-16 14:55:45.143--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.143--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONEERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONEERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONEERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.143--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTION_USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.144--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.144--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTION_USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTION_USERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTION_USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.144--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.145--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.145--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE USERS
+Query: DataModifyQuery(sql="DROP TABLE USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.145--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE PROPERTIES
+[EL Fine]: sql: 2025-11-16 14:55:45.146--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.146--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PROPERTIES' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE PROPERTIES
+Query: DataModifyQuery(sql="DROP TABLE PROPERTIES")
+[EL Fine]: sql: 2025-11-16 14:55:45.146--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONS
+[EL Fine]: sql: 2025-11-16 14:55:45.147--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.147--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONS")
+[EL Fine]: sql: 2025-11-16 14:55:45.147--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE bids
+[EL Fine]: sql: 2025-11-16 14:55:45.148--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.148--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'BIDS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE bids
+Query: DataModifyQuery(sql="DROP TABLE bids")
+[EL Fine]: sql: 2025-11-16 14:55:45.148--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE payments
+[EL Fine]: sql: 2025-11-16 14:55:45.149--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.15--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'PAYMENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE payments
+Query: DataModifyQuery(sql="DROP TABLE payments")
+[EL Fine]: sql: 2025-11-16 14:55:45.15--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE CLIENTS
+[EL Fine]: sql: 2025-11-16 14:55:45.151--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.151--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'CLIENTS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE CLIENTS
+Query: DataModifyQuery(sql="DROP TABLE CLIENTS")
+[EL Fine]: sql: 2025-11-16 14:55:45.151--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTIONEERS
+[EL Fine]: sql: 2025-11-16 14:55:45.152--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.152--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTIONEERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTIONEERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTIONEERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.152--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--DROP TABLE AUCTION_USERS
+[EL Fine]: sql: 2025-11-16 14:55:45.153--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--VALUES(1)
+[EL Warning]: 2025-11-16 14:55:45.153--ServerSession(657381435)--Thread(Thread[#1,main,5,main])--Exception [EclipseLink-4002] (Eclipse Persistence Services - 4.0.4.v202407190748-059428cdd2583c46f1f3e50d235854840a6fa9a7): org.eclipse.persistence.exceptions.DatabaseException
+Internal Exception: java.sql.SQLSyntaxErrorException: 'DROP TABLE' cannot be performed on 'AUCTION_USERS' because it does not exist.
+Error Code: 30000
+Call: DROP TABLE AUCTION_USERS
+Query: DataModifyQuery(sql="DROP TABLE AUCTION_USERS")
+[EL Fine]: sql: 2025-11-16 14:55:45.16--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE USERS (ID BIGINT GENERATED BY DEFAULT AS IDENTITY NOT NULL, DTYPE VARCHAR(31), EMAIL VARCHAR(255) NOT NULL UNIQUE, PASSWORD VARCHAR(255) NOT NULL, PROFILEPICTURE BLOB(2147483647), PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.203--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE PROPERTIES (ID BIGINT GENERATED BY DEFAULT AS IDENTITY NOT NULL, CLIENT_ESTIMATED_VALUE DECIMAL(19,2) NOT NULL, DESCRIPTION VARCHAR(255), TITLE VARCHAR(255) NOT NULL, OWNER_ID BIGINT NOT NULL, PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.21--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE AUCTIONS (ID BIGINT GENERATED BY DEFAULT AS IDENTITY NOT NULL, END_DATE TIMESTAMP NOT NULL, INITIAL_PRICE DECIMAL(19,2) NOT NULL, START_DATE TIMESTAMP NOT NULL, STATUS VARCHAR(255) NOT NULL, PROPERTY_ID BIGINT UNIQUE, PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.217--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE bids (ID BIGINT GENERATED BY DEFAULT AS IDENTITY NOT NULL, amount DECIMAL(19,2) NOT NULL, placed_at TIMESTAMP, auction_id BIGINT NOT NULL, bidder_id BIGINT NOT NULL, PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.223--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE payments (ID BIGINT GENERATED BY DEFAULT AS IDENTITY NOT NULL, amount DECIMAL(19,2), payment_date TIMESTAMP, status VARCHAR(255), winner_id BIGINT, auction_id BIGINT UNIQUE, PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.23--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE CLIENTS (ID BIGINT NOT NULL, CPF VARCHAR(255), PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.236--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE AUCTIONEERS (ID BIGINT NOT NULL, CRECI VARCHAR(255), PRIMARY KEY (ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.24--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--CREATE TABLE AUCTION_USERS (USER_ID BIGINT NOT NULL, AUCTION_ID BIGINT NOT NULL, PRIMARY KEY (USER_ID, AUCTION_ID))
+[EL Fine]: sql: 2025-11-16 14:55:45.244--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE PROPERTIES ADD CONSTRAINT PROPERTIESOWNER_ID FOREIGN KEY (OWNER_ID) REFERENCES USERS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.259--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTIONS ADD CONSTRAINT AUCTIONSPROPERTYID FOREIGN KEY (PROPERTY_ID) REFERENCES PROPERTIES (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.265--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE bids ADD CONSTRAINT FK_bids_auction_id FOREIGN KEY (auction_id) REFERENCES AUCTIONS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.271--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE bids ADD CONSTRAINT FK_bids_bidder_id FOREIGN KEY (bidder_id) REFERENCES USERS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.276--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE payments ADD CONSTRAINT payments_winner_id FOREIGN KEY (winner_id) REFERENCES USERS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.283--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE payments ADD CONSTRAINT paymentsauction_id FOREIGN KEY (auction_id) REFERENCES AUCTIONS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.287--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE CLIENTS ADD CONSTRAINT FK_CLIENTS_ID FOREIGN KEY (ID) REFERENCES USERS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.291--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTIONEERS ADD CONSTRAINT FK_AUCTIONEERS_ID FOREIGN KEY (ID) REFERENCES USERS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.294--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTION_USERS ADD CONSTRAINT AUCTIONUSERSUSERID FOREIGN KEY (USER_ID) REFERENCES USERS (ID)
+[EL Fine]: sql: 2025-11-16 14:55:45.298--ServerSession(657381435)--Connection(623051334)--Thread(Thread[#1,main,5,main])--ALTER TABLE AUCTION_USERS ADD CONSTRAINT CTIONUSERSUCTIONID FOREIGN KEY (AUCTION_ID) REFERENCES AUCTIONS (ID)
+[EL Fine]: moxy: 2025-11-16 14:55:45.329--Thread(Thread[#1,main,5,main])--SAXParserFactory instance: com.sun.org.apache.xerces.internal.jaxp.SAXParserFactoryImpl@6b760460
+[EL Fine]: moxy: 2025-11-16 14:55:45.334--Thread(Thread[#1,main,5,main])--SAXParserFactory instance: com.sun.org.apache.xerces.internal.jaxp.SAXParserFactoryImpl@28a6301f
+[EL Fine]: sql: 2025-11-16 14:55:45.364--ClientSession(277601240)--Connection(623051334)--Thread(Thread[#1,main,5,main])--INSERT INTO USERS (EMAIL, PASSWORD, PROFILEPICTURE, DTYPE) VALUES (?, ?, ?, ?)
+	bind => [findauctioneer@example.com, password123, null, Auctioneer]
+[EL Fine]: sql: 2025-11-16 14:55:45.393--ClientSession(277601240)--Connection(623051334)--Thread(Thread[#1,main,5,main])--INSERT INTO AUCTIONEERS (CRECI, ID) VALUES (?, ?)
+	bind => [54321-A, 1]
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="testPersistAuctioneer" classname="entity.AuctioneerTest" time="0.005">
+    <system-out><![CDATA[[EL Fine]: moxy: 2025-11-16 14:55:45.42--Thread(Thread[#1,main,5,main])--SAXParserFactory instance: com.sun.org.apache.xerces.internal.jaxp.SAXParserFactoryImpl@ba354ca
+[EL Fine]: sql: 2025-11-16 14:55:45.424--ClientSession(1844700236)--Connection(623051334)--Thread(Thread[#1,main,5,main])--INSERT INTO USERS (EMAIL, PASSWORD, PROFILEPICTURE, DTYPE) VALUES (?, ?, ?, ?)
+	bind => [auctioneer@example.com, password123, null, Auctioneer]
+[EL Fine]: sql: 2025-11-16 14:55:45.426--ClientSession(1844700236)--Connection(623051334)--Thread(Thread[#1,main,5,main])--INSERT INTO AUCTIONEERS (CRECI, ID) VALUES (?, ?)
+	bind => [12345-F, 2]
+]]></system-out>
+  </testcase>
+  <testcase name="testAuctioneerInheritance" classname="entity.AuctioneerTest" time="0.009">
+    <system-out><![CDATA[[EL Fine]: moxy: 2025-11-16 14:55:45.431--Thread(Thread[#1,main,5,main])--SAXParserFactory instance: com.sun.org.apache.xerces.internal.jaxp.SAXParserFactoryImpl@d56aaa6
+[EL Fine]: sql: 2025-11-16 14:55:45.434--ClientSession(28010264)--Connection(623051334)--Thread(Thread[#1,main,5,main])--INSERT INTO USERS (EMAIL, PASSWORD, PROFILEPICTURE, DTYPE) VALUES (?, ?, ?, ?)
+	bind => [auctioneer_inheritance@example.com, password123, null, Auctioneer]
+[EL Fine]: sql: 2025-11-16 14:55:45.436--ClientSession(28010264)--Connection(623051334)--Thread(Thread[#1,main,5,main])--INSERT INTO AUCTIONEERS (CRECI, ID) VALUES (?, ?)
+	bind => [99999-Z, 3]
+]]></system-out>
+  </testcase>
+</testsuite>

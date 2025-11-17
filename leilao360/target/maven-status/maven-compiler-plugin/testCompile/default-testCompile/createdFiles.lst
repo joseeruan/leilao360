@@ -1,0 +1,8 @@
+base\BaseTest.class
+entity\ClientTest.class
+entity\PaymentTest.class
+entity\AuctionTest.class
+entity\UserTest.class
+entity\AuctioneerTest.class
+entity\BidTest.class
+entity\PropertyTest.class
