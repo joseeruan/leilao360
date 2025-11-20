@@ -6,29 +6,29 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name = "payments")
+@Table(name = "PAYMENTS")
 public class Payment implements Serializable {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name="amount", precision = 19, scale = 2)
+    @Column(name="AMOUNT", precision = 19, scale = 2)
     private BigDecimal amount;
 
-    @Column(name="payment_date")
+    @Column(name="PAYMENT_DATE")
     private LocalDateTime paymentDate;
 
     @Enumerated(EnumType.STRING)
-    @Column(name="status")
+    @Column(name="STATUS")
     private PaymentStatus status;
 
     @ManyToOne
-    @JoinColumn(name="winner_id")
+    @JoinColumn(name="WINNER_ID")
     private User winner;
 
     @OneToOne
-    @JoinColumn(name="auction_id", unique = true)
+    @JoinColumn(name="AUCTION_ID", unique = true)
     private Auction auction;
 
     // getters / setters

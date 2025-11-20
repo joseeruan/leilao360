@@ -12,9 +12,9 @@ public class Property implements Serializable {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(nullable = false)
+    @Column(name="TITLE", nullable = false)
     private String title;
-
+    @Column(name="DESCRIPTION")
     private String description;
 
     @Column(name = "CLIENT_ESTIMATED_VALUE", precision = 19, scale = 2, nullable = false)

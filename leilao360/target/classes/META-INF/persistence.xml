@@ -3,21 +3,22 @@
   <persistence-unit name="leilao360PU" transaction-type="RESOURCE_LOCAL">
     <provider>org.eclipse.persistence.jpa.PersistenceProvider</provider>
     <class>entity.User</class>
+    <class>entity.Client</class>
+    <class>entity.Auctioneer</class>
     <class>entity.Property</class>
     <class>entity.Auction</class>
     <class>entity.Bid</class>
     <class>entity.Payment</class>
-    <class>entity.Client</class>
-    <class>entity.Auctioneer</class>
     <properties>
-      <!-- Configuração do Derby em modo memória -->
-      <property name="jakarta.persistence.jdbc.driver" value="org.apache.derby.jdbc.EmbeddedDriver"/>
-      <property name="jakarta.persistence.jdbc.url" value="jdbc:derby:memory:exemplo_01;create=true"/>
+      <property name="jakarta.persistence.jdbc.driver" value="org.apache.derby.jdbc.ClientDriver"/>
+      <property name="jakarta.persistence.jdbc.url" value="jdbc:derby://localhost:1527/leilao360_db;create=true"/>
       <property name="jakarta.persistence.jdbc.user" value="app"/>
       <property name="jakarta.persistence.jdbc.password" value="app"/>
-      <!-- EclipseLink: recria o schema automaticamente -->
       <property name="jakarta.persistence.schema-generation.database.action" value="drop-and-create"/>
       <property name="eclipselink.logging.level" value="FINE"/>
+      <property name="eclipselink.target-database" value="Derby"/>
+      <property name="eclipselink.jdbc.native-sql" value="true"/>
+      <property name="eclipselink.weaving" value="static"/>
     </properties>
   </persistence-unit>
 </persistence>

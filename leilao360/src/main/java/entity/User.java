@@ -6,7 +6,8 @@ import java.util.List;
 
 @Entity
 @Table(name = "USERS")
-@Inheritance(strategy = InheritanceType.JOINED) 
+@Inheritance(strategy = InheritanceType.JOINED)
+@DiscriminatorColumn(name = "DISC_USER", discriminatorType = DiscriminatorType.STRING)
 public class User {
 
     @Id
