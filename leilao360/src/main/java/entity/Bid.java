@@ -6,25 +6,25 @@ import java.math.BigDecimal;
 import java.time.LocalDateTime;
 
 @Entity
-@Table(name = "bids")
+@Table(name = "BIDS")
 public class Bid implements Serializable {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 
-    @Column(name="amount", precision = 19, scale = 2, nullable = false)
+    @Column(name="AMOUNT", precision = 19, scale = 2, nullable = false)
     private BigDecimal amount;
 
-    @Column(name="placed_at")
+    @Column(name="PLACED_AT")
     private LocalDateTime placedAt;
 
     @ManyToOne
-    @JoinColumn(name="bidder_id", nullable = false)
+    @JoinColumn(name="BIDDER_ID", nullable = false)
     private User bidder;
 
     @ManyToOne
-    @JoinColumn(name="auction_id", nullable = false)
+    @JoinColumn(name="AUCTION_ID", nullable = false)
     private Auction auction;
 
     public Long getId() { return id; }

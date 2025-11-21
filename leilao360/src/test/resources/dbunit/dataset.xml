@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<dataset>
+    <USERS
+            EMAIL="joao@teste.com"
+            PASSWORD="senha123"
+            DISC_USER="Auctioneer"
+    />
+    <USERS
+            EMAIL="maria@teste.com"
+            PASSWORD="senha456"
+            DISC_USER="Client"
+    />
+    <AUCTIONEERS
+            ID="1"
+            CRECI="12345"
+    />
+    <CLIENTS
+            ID="2"
+            CPF="978"
+    />
+    <PROPERTIES
+            TITLE="Casa na Praia"
+            DESCRIPTION="Casa ampla com vista para o mar"
+            CLIENT_ESTIMATED_VALUE="150000.00"
+            OWNER_ID="1"
+    />
+    <PROPERTIES
+            TITLE="Apartamento no Centro"
+            DESCRIPTION="Apto 2 quartos, ótima localização"
+            CLIENT_ESTIMATED_VALUE="220000.00"
+            OWNER_ID="1"
+    />
+    <AUCTIONS
+            START_DATE="2025-11-01 09:00:00"
+            END_DATE="2025-11-08 18:00:00"
+            INITIAL_PRICE="50000.00"
+            STATUS="OPEN"
+            PROPERTY_ID="1"
+    />
+    <AUCTION_USERS
+            AUCTION_ID="1"
+            USER_ID="1"
+    />
+    <AUCTION_USERS
+            AUCTION_ID="1"
+            USER_ID="2"
+    />
+    <BIDS
+            AMOUNT="60000.00"
+            PLACED_AT="2025-11-01 10:15:00"
+            BIDDER_ID="2"
+            AUCTION_ID="1"
+    />
+    <BIDS
+            AMOUNT="65000.00"
+            PLACED_AT="2025-11-02 14:30:00"
+            BIDDER_ID="2"
+            AUCTION_ID="1"
+    />
+    <PAYMENTS
+            AMOUNT="65000.00"
+            PAYMENT_DATE="2025-11-09 12:00:00"
+            STATUS="PENDING"
+            WINNER_ID="2"
+            AUCTION_ID="1"
+    />
+</dataset>
